@@ -26,15 +26,14 @@ The project is inspired by terrain generation techniques used in games and simul
 
 ## Project Structure
 Procedural-Generation-AI/
+src/
+│ main.py
+│ noise.py
+│ ai_refinement.py
+│ visualize.py
 │
-├── src/
-│ ├── main.py
-│ ├── noise.py
-│ ├── ai_refinement.py
-│ └── visualize.py
-│
-├── README.md
-└── requirements.txt
+README.md
+requirements.txt
 
 
 ---
